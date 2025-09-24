@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body {
+    color: #fff; /* This sets the text color to white */
+    background-color: #000;
+}
+h1{
+  color: emerald;
+  text-align: center;
+  margin-top: 20px;
+  font-size: 40px;
+  font-weight: bold;
+  font-family: 'Arial', sans-serif;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
